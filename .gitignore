@@ -1,0 +1,28 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build output
+build/
+
+# Test, coverage, and tooling caches
+.pytest_cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+
+# IDE and editor state
+.idea/
+*.swp
+*.swo
